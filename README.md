@@ -10,7 +10,7 @@
 
 ###
 
-<p data-importer="text" align="left">✨ Creating bugs since I started coding<br>📚 I'm currently learning Java and Python<br>🎯 Goals: Become a skilled software developer and build real-world applications.<br>🎲 Fun fact: I enjoy solving problems and turning ideas into code</p>
+<p data-importer="text" align="left">✨ Creating bugs since I started coding<br>📚 I'm currently learning Java and Python and also diving into Cloud Computing<br>🎯 Goals: Become a skilled software developer and build real-world applications.<br>🎲 Fun fact: I enjoy solving problems and turning ideas into code</p>
 
 ###
 
